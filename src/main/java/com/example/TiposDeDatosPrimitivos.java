@@ -2,33 +2,58 @@ package com.example;
 
 public class TiposDeDatosPrimitivos {
 
-    public static void main(String[] args) {
-        byte edad = 25 + 1;
-        short año = 2026;
-        int poblacion = 8000000;
-        long grande = 12345678900L;
+    public static void demostrarEnteros(){ 
+        // Tipos de datos primitivos en Java
+        byte b = 100;          // 8 bits
+        short s = 10000;      // 16 bits
+        int i = 100000;        // 32 bits
+        long l = 1000000000L; // 64 bits
 
-        System.out.println(edad);
-        System.out.println(año);
-        System.out.println(poblacion);
-        System.out.println(grande);
+     
+        System.out.println("byte: " + b);
+        System.out.println("short: " + s);
+        System.out.println("int: " + i);
+        System.out.println("long: " + l);
+    }
 
-        float nota = 3.5f;
-        double pi = 3.14;
+    public static void demostrarFlotantes() {
+        float f = 5.5f;
+        double d = 10.25;
 
-        System.out.println(nota);
-        System.out.println(pi);
+        System.out.println("float: " + f);
+        System.out.println("double: " + d);
+    }
 
-        char letra = 'E';
-        char numeros = '8';
+    public static void demostrarCaracteres() {
+        char letra = 'A';
+        System.out.println("char: " + letra);
+    }
 
-        System.out.println(letra);
-        System.out.println(numeros);
+    public static void demostrarBooleanos() {
+        boolean activo = true;
+        System.out.println("boolean: " + activo);
+    }
 
-        boolean verdad = true;
-        boolean mentira = false;
+     byte by;
+    short sh;
+    int in;
+    long lo;
+    float fl;
+    double dou;
+    char ch;
+    boolean bool;
 
-        System.out.println(verdad);
-        System.out.println(mentira);
+    public void demostrarValoresPorDefecto() {
+
+        System.out.println("byte: " + by);
+        System.out.println("short: " + sh);
+        System.out.println("int: " + in);
+        System.out.println("long: " + lo);
+        System.out.println("float: " + fl);
+        System.out.println("double: " + dou);
+        System.out.println("char: " + ch);
+        System.out.println("boolean: " + bool);
     }
 }
+
+    

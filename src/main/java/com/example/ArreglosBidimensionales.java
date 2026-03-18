@@ -2,50 +2,58 @@ package com.example;
 
 public class ArreglosBidimensionales {
 
-    public static void main(String[] args) {
+    // Declarar y crear matriz
+    public static void declararCrearMatrices() {
+
         int[][] matriz = {
-                { 1, 2, 3 },
-                { 4, 5, 6 },
-                { 7, 8, 9 }
+            {1, 2, 3},
+            {4, 5, 6},
+            {7, 8, 9}
+        };
+
+        System.out.println("Matriz creada");
+    }
+
+    // Recorrer matriz
+    public static void recorrerMatriz() {
+
+        int[][] matriz = {
+            {1, 2, 3},
+            {4, 5, 6},
+            {7, 8, 9}
         };
 
         for (int i = 0; i < matriz.length; i++) {
-            for (int j = 0; j < matriz.length; j++) {
-                System.out.print(matriz[i][j]);
+
+            for (int j = 0; j < matriz[i].length; j++) {
+
+                System.out.print(matriz[i][j] + " ");
             }
+
             System.out.println();
         }
+    }
+
+    // Uso típico de matrices
+    public static void ejemploUsosTipicos() {
+
+        int[][] matriz = {
+            {1, 2},
+            {3, 4}
+        };
 
         int suma = 0;
 
         for (int i = 0; i < matriz.length; i++) {
-            for (int j = 0; j < matriz.length; j++) {
+
+            for (int j = 0; j < matriz[i].length; j++) {
+
                 suma += matriz[i][j];
             }
-        }
-        System.out.println("suma de la matriz: " + suma);
 
-        int[][] matriz2 = {
-                { 1, 2, 3 },
-                { 4, 5, 6 }
-        };
-
-        for (int i = 0; i < matriz2.length; i++) {
-            for (int j = 0; j <= matriz2.length; j++) {
-                System.out.print(matriz2[i][j]);
-            }
-            System.out.println();
         }
 
+        System.out.println("Suma de matriz: " + suma);
     }
 
-    public static void recibeMatriz(int[][] matriz) {
-        int suma = 0;
-        for (int i = 0; i < matriz.length; i++) {
-            for (int j = 0; j < matriz.length; j++) {
-                suma += matriz[i][j];
-            }
-        }
-        System.out.println("la suma de la matriz es: " + suma);
-    }
 }

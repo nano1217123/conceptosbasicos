@@ -2,34 +2,34 @@ package com.example;
 
 public class MetodosEstaticosSimples {
 
-    public static void main(String[] args) {
+    // método sin parámetros ni retorno
+    public static void ejemploDeclaracionLlamada() {
 
-        saludar();
-        saludoPropio("emiliano");
-        int resultado = suma(1, 8);
-        System.out.println(resultado);
-        double resul = mul(resultado, resultado);
-        System.out.println(resul);
-
+        System.out.println("Hola desde un método estático");
     }
 
-    public static void saludar() {
-        System.out.println("hola");
+    // método con parámetros
+    public static void ejemploPasoParametros(String nombre) {
+
+        System.out.println("Hola " + nombre);
     }
 
-    public static void saludoPropio(String nombre) {
-        System.out.println("hola" + nombre);
+    // método con retorno
+    public static int ejemploRetornoValores(int a, int b) {
+
+        int suma = a + b;
+        return suma;
     }
 
-    public static int suma(int a, int b) {
+    // sobrecarga de métodos
+    public static int ejemploSobrecarga(int a, int b) {
+
         return a + b;
     }
 
-    public static int mul(int a, int b) {
-        return a * b;
+    public static double ejemploSobrecarga(double a, double b) {
+
+        return a + b;
     }
 
-    public static double mul(double a, double b) {
-        return a * b;
-    }
 }

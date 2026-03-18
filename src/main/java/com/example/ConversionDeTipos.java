@@ -1,29 +1,26 @@
 package com.example;
 
 public class ConversionDeTipos {
-    
-    public static void main(String[] args) {
+   
 
+    public static void demostrarCastingImplicito() {
         int numero = 10;
-        double decimal = numero;
-        System.out.println(decimal);
+        double resultado = numero;
 
-        double numeros = 2.8812;
-        int entero = (int)numeros;
-        System.out.println(entero);
-        
-        int grande = 130;
-        byte pequeño = (byte)grande;
-        System.out.println(pequeño);
+        System.out.println("Casting implícito: " + resultado);
+    }
 
-        int cincuenta = 50;
-        double cambio = cincuenta;
-        System.out.println(cambio);
+    public static void demostrarCastingExplicito() {
+        double numero = 9.8;
+        int resultado = (int) numero;
 
-        double valor = 15.99;
-        int val = (int) valor;
-        System.out.println(val);
+        System.out.println("Casting explícito: " + resultado);
+    }
 
-        
+    public static void demostrarProblemasDePrecision() {
+        double numero = 9.99;
+        int resultado = (int) numero;
+
+        System.out.println("Se pierde precisión: " + resultado);
     }
 }

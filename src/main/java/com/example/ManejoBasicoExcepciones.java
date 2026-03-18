@@ -1,66 +1,90 @@
 package com.example;
 
-import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class ManejoBasicoExcepciones {
 
-    public static void main(String[] args) {
-
-        Scanner scanner = new Scanner(System.in);
-
-        ejemploTryCatchDivision();
-        ejemploTryCatchInput(scanner);
-        ejemploBloqueFinally();
-        evitarCierrePrograma();
-
-        scanner.close(); 
-    }
-
+    // Try-Catch con división
     public static void ejemploTryCatchDivision() {
 
         try {
-            int resultado = 10 / 0;
-            System.out.println("Resultado: " + resultado);
-        } catch (ArithmeticException e) {
-            System.out.println("Error: No se puede dividir por cero.");
-        }
 
-        System.out.println("El programa continúa...");
+            int a = 10;
+            int b = 0;
+
+            int resultado = a / b;
+
+            System.out.println(resultado);
+
+        } catch (ArithmeticException e) {
+
+            System.out.println("Error: división por cero");
+
+        }
     }
 
-    public static void ejemploTryCatchInput(Scanner scanner) {
+    // Try-Catch con Scanner
+    public static void ejemploTryCatchInput() {
+
+        Scanner sc = new Scanner(System.in);
 
         try {
+
             System.out.print("Ingrese un número: ");
-            int numero = scanner.nextInt();
-            System.out.println("Número ingresado: " + numero);
-        } catch (InputMismatchException e) {
-            System.out.println("Error: Debe ingresar un número entero.");
+            int numero = sc.nextInt();
+
+            System.out.println("Número: " + numero);
+
+        } catch (Exception e) {
+
+            System.out.println("Entrada inválida");
+
         }
+
     }
 
+    // Bloque finally
     public static void ejemploBloqueFinally() {
 
         try {
-            System.out.println("Intentando dividir...");
-            int resultado = 5 / 0;
+
+            int x = 5 / 1;
+            System.out.println("Resultado: " + x);
+
         } catch (ArithmeticException e) {
-            System.out.println("Ocurrió un error.");
+
+            System.out.println("Error");
+
         } finally {
-            System.out.println("Este bloque siempre se ejecuta.");
+
+            System.out.println("Este bloque siempre se ejecuta");
+
         }
     }
 
+    // Evitar que el programa falle
     public static void evitarCierrePrograma() {
 
-        try {
-            String texto = null;
-            System.out.println(texto.length());
-        } catch (NullPointerException e) {
-            System.out.println("Error: El objeto es null.");
+        Scanner sc = new Scanner(System.in);
+        int numero = 0;
+        boolean valido = false;
+
+        while (!valido) {
+
+            try {
+
+                System.out.print("Ingrese un número: ");
+                numero = sc.nextInt();
+                valido = true;
+
+            } catch (Exception e) {
+
+                System.out.println("Entrada incorrecta, intente otra vez.");
+                sc.nextLine();
+            }
+
         }
 
-        System.out.println("El programa no se detuvo.");
+        System.out.println("Número ingresado: " + numero);
     }
 }

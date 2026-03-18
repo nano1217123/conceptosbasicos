@@ -1,55 +1,51 @@
 package com.example;
 
 public class ArreglosUnidimensionales {
-    public static void main(String[] args) {
-        int[] numeros = { 10, 20, 30, 40 };
 
-        int[] enteros = { 9, 12, 14, 16 };
-        System.out.println(enteros.length);
+    // Declarar, crear e inicializar un array
+    public static void declararCrearInicializar() {
 
-        for (int i = 0; i < enteros.length; i++) {
-            System.out.println(enteros[i]);
-        }
+        int[] numeros = {10, 20, 30, 40, 50};
 
-        for (int i : enteros) {
-            System.out.println(i);
-        }
+        System.out.println("Array creado");
+    }
 
-        System.out.println(numeros.length);
+    // Mostrar longitud del array
+    public static void mostrarLongitud() {
+
+        int[] numeros = {10, 20, 30, 40, 50};
+
+        System.out.println("Longitud: " + numeros.length);
+    }
+
+    // Recorrer con for clásico
+    public static void recorrerConForClasico() {
+
+        int[] numeros = {10, 20, 30, 40, 50};
+
         for (int i = 0; i < numeros.length; i++) {
             System.out.println(numeros[i]);
         }
-
-        for (int i : numeros) {
-            System.out.println(i);
-        }
-
-        System.out.println("array de numeros ejercicio 1");
-        mostrarArray(numeros);
-        
-        
-        System.out.println("array de numeros enteros ejercicio 2");
-        recibeArray(enteros);
-
-        System.out.println("array creado apartir de return");
-        mostrarArray(crearArray());
     }
 
-    public static void mostrarArray(int[] numero) {
-        for (int i : numero) {
-            System.out.println(i);
+    // Recorrer con for-each
+    public static void recorrerConForEach() {
+
+        int[] numeros = {10, 20, 30, 40, 50};
+
+        for (int num : numeros) {
+            System.out.println(num);
         }
     }
 
-    public static int[] crearArray() {
-        return new int[] { 1, 2, 3 };
+    // Array como parámetro y retorno
+    public static int[] arrayComoParametroYRetorno(int[] datos) {
+
+        for (int i = 0; i < datos.length; i++) {
+            datos[i] = datos[i] * 2;
+        }
+
+        return datos;
     }
 
-    public static void recibeArray(int[] entero) {
-        int suma = 0;
-        for (int i : entero) {
-            suma += i;
-        }
-        System.out.println(suma);
-    }
 }
